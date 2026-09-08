@@ -780,6 +780,7 @@ nodes:
   connects_to:
   - sklaventanz
   - vomit_tear
+  - byul_org
 - id: choi_joonyong
   type: person
   name: 최준용 (Choi Joonyong)
